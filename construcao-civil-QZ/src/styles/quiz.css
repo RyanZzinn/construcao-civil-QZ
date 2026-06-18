@@ -1,0 +1,69 @@
+.quiz{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+.quiz-header{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.quiz-card{
+
+    width:600px;
+
+    max-width:100%;
+
+    padding:30px;
+
+    border:1px solid #ccc;
+
+    border-radius:12px;
+
+}
+
+.categoria{
+
+    font-weight:bold;
+
+}
+
+.pergunta{
+
+    margin:20px 0;
+
+}
+
+.alternativas{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.alternativas button{
+
+    height:50px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}

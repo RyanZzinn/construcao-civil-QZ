@@ -5,8 +5,12 @@ import App from "./App";
 
 import "./index.css";
 
+import { QuizProvider } from "./context/QuizContext";
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <App />
+    <QuizProvider>
+      <App />
+    </QuizProvider>
   </React.StrictMode>
 );

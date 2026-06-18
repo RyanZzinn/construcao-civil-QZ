@@ -1,0 +1,26 @@
+{
+  "id": 1,
+  "categoria": "EPIs",
+
+  "nivel": 1,
+  "dificuldade": "Fácil",
+
+  "pergunta": "Qual EPI protege a cabeça?",
+
+  "imagem": "epis/capacete.png",
+
+  "alternativas": [
+    "Capacete",
+    "Botina",
+    "Óculos",
+    "Luva"
+  ],
+
+  "resposta": "Capacete",
+
+  "explicacao": "O capacete protege contra impactos e queda de objetos.",
+
+  "tempo": 30,
+
+  "ativo": true
+}
